@@ -1,0 +1,6 @@
+TLC 100k/12D; Fixed: C=21297.1634 ms, R=0.99640625, all-checkpoint attainment=3/3; Warm: C=20260.2116 ms, R=0.99587240, all-checkpoint attainment=2/3; Partial: C=20887.9719 ms, R=0.99641927, all-checkpoint attainment=3/3; Rebuilt: C=20341.4507 ms, R=0.99575521, all-checkpoint attainment=2/3
+Gowalla 100k/32D; Fixed: C=24043.7138 ms, R=0.99309896, all-checkpoint attainment=1/3; Warm: C=23236.0467 ms, R=0.99304688, all-checkpoint attainment=1/3; Partial: C=21789.1088 ms, R=0.99257812, all-checkpoint attainment=1/3; Rebuilt: C=23911.7102 ms, R=0.99393229, all-checkpoint attainment=2/3
+Constructed 16k/32D; Fixed: C=6116.6678 ms, R=1.00000000, all-checkpoint attainment=3/3; Warm: C=4349.5685 ms, R=0.99943034, all-checkpoint attainment=3/3; Partial: C=5268.2132 ms, R=0.99985352, all-checkpoint attainment=3/3; Rebuilt: C=1604.7335 ms, R=0.99998372, all-checkpoint attainment=3/3
+TLC 100k/12D at 0.999: Fixed 1/3, Warm 1/3, Partial 1/3, Rebuilt 0/3
+Gowalla 100k/32D at 0.999: Fixed 0/3, Warm 0/3, Partial 0/3, Rebuilt 0/3
+Constructed 16k/32D at 0.999: Fixed 3/3, Warm 3/3, Partial 2/3, Rebuilt 3/3

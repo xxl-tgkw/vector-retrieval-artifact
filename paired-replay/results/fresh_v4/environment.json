@@ -1,0 +1,37 @@
+{
+  "python": "3.10.12",
+  "faiss": "1.15.0",
+  "numpy": "2.2.6",
+  "threads": 1,
+  "oracle_workers": 4,
+  "grid": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "rules": [
+    "0.99",
+    "0.999",
+    "margin"
+  ],
+  "policies": [
+    "ivf_fixed",
+    "ivf_warm",
+    "ivf_partial",
+    "ivf_rebuilt"
+  ],
+  "batch": 128,
+  "validation": 256,
+  "test": 1024,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "kernel": "8686b284218127f72222f24f540ef0a8b319ba453862b43a0fda8f9c12c93949"
+}

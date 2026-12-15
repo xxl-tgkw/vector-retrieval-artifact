@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "run_count": 107,
+  "returned_query_checks": 407904,
+  "state_checks": 93,
+  "oracle_tied_boundaries": 10,
+  "fixture_sha256": "0e677aa7e8cb961671e5c347356ff5d761352fdd765e999288456ae2e149244f",
+  "scope": "all available event states and returned queries; source event timestamps are not observed production ANN requests",
+  "live_selector_controls": 6
+}

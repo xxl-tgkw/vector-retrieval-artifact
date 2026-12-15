@@ -1,0 +1,336 @@
+{
+  "quality_constrained_pairs": [
+    {
+      "dataset": "tlc",
+      "policy": "ivf_warm",
+      "floor": 0.99,
+      "comparisons": [
+        {
+          "seed": 0,
+          "cost_ratio": 0.9305741786201163,
+          "both_attain": true
+        },
+        {
+          "seed": 1,
+          "cost_ratio": 0.8927364382831771,
+          "both_attain": false
+        },
+        {
+          "seed": 2,
+          "cost_ratio": 1.034185660510938,
+          "both_attain": true
+        }
+      ]
+    },
+    {
+      "dataset": "tlc",
+      "policy": "ivf_partial",
+      "floor": 0.99,
+      "comparisons": [
+        {
+          "seed": 0,
+          "cost_ratio": 0.9483671158702339,
+          "both_attain": true
+        },
+        {
+          "seed": 1,
+          "cost_ratio": 0.9949286023268479,
+          "both_attain": true
+        },
+        {
+          "seed": 2,
+          "cost_ratio": 1.0015262092913149,
+          "both_attain": true
+        }
+      ]
+    },
+    {
+      "dataset": "tlc",
+      "policy": "ivf_rebuilt",
+      "floor": 0.99,
+      "comparisons": [
+        {
+          "seed": 0,
+          "cost_ratio": 0.9580970775957042,
+          "both_attain": true
+        },
+        {
+          "seed": 1,
+          "cost_ratio": 0.8821249730734965,
+          "both_attain": false
+        },
+        {
+          "seed": 2,
+          "cost_ratio": 1.027037484387486,
+          "both_attain": true
+        }
+      ]
+    },
+    {
+      "dataset": "shape",
+      "policy": "ivf_warm",
+      "floor": 0.99,
+      "comparisons": [
+        {
+          "seed": 0,
+          "cost_ratio": 1.0272773807556133,
+          "both_attain": false
+        },
+        {
+          "seed": 1,
+          "cost_ratio": 0.8640809534276797,
+          "both_attain": false
+        },
+        {
+          "seed": 2,
+          "cost_ratio": 1.0032387824718694,
+          "both_attain": true
+        }
+      ]
+    },
+    {
+      "dataset": "shape",
+      "policy": "ivf_partial",
+      "floor": 0.99,
+      "comparisons": [
+        {
+          "seed": 0,
+          "cost_ratio": 1.0169164470823744,
+          "both_attain": false
+        },
+        {
+          "seed": 1,
+          "cost_ratio": 0.843062870430798,
+          "both_attain": false
+        },
+        {
+          "seed": 2,
+          "cost_ratio": 0.8476983664084925,
+          "both_attain": true
+        }
+      ]
+    },
+    {
+      "dataset": "shape",
+      "policy": "ivf_rebuilt",
+      "floor": 0.99,
+      "comparisons": [
+        {
+          "seed": 0,
+          "cost_ratio": 1.0257599235617487,
+          "both_attain": false
+        },
+        {
+          "seed": 1,
+          "cost_ratio": 0.9544771995266811,
+          "both_attain": false
+        },
+        {
+          "seed": 2,
+          "cost_ratio": 1.0006526209915279,
+          "both_attain": true
+        }
+      ]
+    },
+    {
+      "dataset": "stress",
+      "policy": "ivf_warm",
+      "floor": 0.99,
+      "comparisons": [
+        {
+          "seed": 0,
+          "cost_ratio": 1.0006752885411703,
+          "both_attain": true
+        },
+        {
+          "seed": 1,
+          "cost_ratio": 0.5420127651595269,
+          "both_attain": true
+        },
+        {
+          "seed": 2,
+          "cost_ratio": 0.5953012098911414,
+          "both_attain": true
+        }
+      ]
+    },
+    {
+      "dataset": "stress",
+      "policy": "ivf_partial",
+      "floor": 0.99,
+      "comparisons": [
+        {
+          "seed": 0,
+          "cost_ratio": 0.9933325358081302,
+          "both_attain": true
+        },
+        {
+          "seed": 1,
+          "cost_ratio": 0.5728258894205147,
+          "both_attain": true
+        },
+        {
+          "seed": 2,
+          "cost_ratio": 1.0255836525697384,
+          "both_attain": true
+        }
+      ]
+    },
+    {
+      "dataset": "stress",
+      "policy": "ivf_rebuilt",
+      "floor": 0.99,
+      "comparisons": [
+        {
+          "seed": 0,
+          "cost_ratio": 0.2664522687490816,
+          "both_attain": true
+        },
+        {
+          "seed": 1,
+          "cost_ratio": 0.25475177446419045,
+          "both_attain": true
+        },
+        {
+          "seed": 2,
+          "cost_ratio": 0.2660663940418425,
+          "both_attain": true
+        }
+      ]
+    }
+  ],
+  "strict_target": [
+    {
+      "dataset": "tlc",
+      "policy": "ivf_fixed",
+      "floor": 0.999,
+      "passed": 1,
+      "validation_feasible": 3,
+      "C": 40412.60264466672,
+      "CV": 42300.48160200005,
+      "mean_recall": 0.9992317708333335,
+      "worst_checkpoint_recall": 0.9985026041666667
+    },
+    {
+      "dataset": "tlc",
+      "policy": "ivf_warm",
+      "floor": 0.999,
+      "passed": 1,
+      "validation_feasible": 3,
+      "C": 42682.43104000002,
+      "CV": 44594.03109466669,
+      "mean_recall": 0.9991666666666665,
+      "worst_checkpoint_recall": 0.9970052083333333
+    },
+    {
+      "dataset": "tlc",
+      "policy": "ivf_partial",
+      "floor": 0.999,
+      "passed": 1,
+      "validation_feasible": 3,
+      "C": 39673.69251733331,
+      "CV": 41571.80845299998,
+      "mean_recall": 0.9992317708333335,
+      "worst_checkpoint_recall": 0.9985026041666667
+    },
+    {
+      "dataset": "tlc",
+      "policy": "ivf_rebuilt",
+      "floor": 0.999,
+      "passed": 0,
+      "validation_feasible": 3,
+      "C": 40402.24143366675,
+      "CV": 42284.641660333415,
+      "mean_recall": 0.9992447916666665,
+      "worst_checkpoint_recall": 0.9979817708333333
+    },
+    {
+      "dataset": "shape",
+      "policy": "ivf_fixed",
+      "floor": 0.999,
+      "passed": 0,
+      "validation_feasible": 3,
+      "C": 50926.43710333334,
+      "CV": 52890.42380266668,
+      "mean_recall": 0.9993489583333335,
+      "worst_checkpoint_recall": 0.9981770833333333
+    },
+    {
+      "dataset": "shape",
+      "policy": "ivf_warm",
+      "floor": 0.999,
+      "passed": 0,
+      "validation_feasible": 3,
+      "C": 55867.89356233329,
+      "CV": 57842.830987999965,
+      "mean_recall": 0.9993229166666667,
+      "worst_checkpoint_recall": 0.998046875
+    },
+    {
+      "dataset": "shape",
+      "policy": "ivf_partial",
+      "floor": 0.999,
+      "passed": 0,
+      "validation_feasible": 3,
+      "C": 50820.06691966668,
+      "CV": 52788.33744366668,
+      "mean_recall": 0.9993229166666667,
+      "worst_checkpoint_recall": 0.9981770833333333
+    },
+    {
+      "dataset": "shape",
+      "policy": "ivf_rebuilt",
+      "floor": 0.999,
+      "passed": 0,
+      "validation_feasible": 3,
+      "C": 57406.57763099996,
+      "CV": 59372.26181633329,
+      "mean_recall": 0.9994270833333334,
+      "worst_checkpoint_recall": 0.99765625
+    },
+    {
+      "dataset": "stress",
+      "policy": "ivf_fixed",
+      "floor": 0.999,
+      "passed": 3,
+      "validation_feasible": 3,
+      "C": 6123.023455000001,
+      "CV": 6690.151896,
+      "mean_recall": 1.0,
+      "worst_checkpoint_recall": 1.0
+    },
+    {
+      "dataset": "stress",
+      "policy": "ivf_warm",
+      "floor": 0.999,
+      "passed": 3,
+      "validation_feasible": 3,
+      "C": 4755.460428999999,
+      "CV": 5262.245599666666,
+      "mean_recall": 0.9999511718750002,
+      "worst_checkpoint_recall": 0.9998697916666667
+    },
+    {
+      "dataset": "stress",
+      "policy": "ivf_partial",
+      "floor": 0.999,
+      "passed": 2,
+      "validation_feasible": 3,
+      "C": 5287.632550000004,
+      "CV": 5831.310821666671,
+      "mean_recall": 0.999853515625,
+      "worst_checkpoint_recall": 0.9995442708333333
+    },
+    {
+      "dataset": "stress",
+      "policy": "ivf_rebuilt",
+      "floor": 0.999,
+      "passed": 3,
+      "validation_feasible": 3,
+      "C": 1604.4791149999994,
+      "CV": 1936.6836493333328,
+      "mean_recall": 0.9999837239583332,
+      "worst_checkpoint_recall": 0.9999348958333334
+    }
+  ]
+}

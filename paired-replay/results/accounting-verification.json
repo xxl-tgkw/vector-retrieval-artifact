@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "numeric_checks": 1180,
+  "native_summary_rows": 188,
+  "quake_summary_rows": 26,
+  "selection": "validation-only smallest qualifying measured budget; all infeasible endpoints retained",
+  "service": "insert + deletion + maintenance + selected test predicate + selected test search",
+  "calibration": "all measured validation predicate and search calls charged"
+}

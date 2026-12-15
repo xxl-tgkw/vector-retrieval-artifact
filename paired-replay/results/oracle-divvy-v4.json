@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "city": "divvy",
+  "active_states": 30,
+  "queries": 38400,
+  "tied_boundaries": 0,
+  "source_hashes": {
+    "workload_divvy_0_observed.json.gz": "e3f42255e116f3feb279f6abae65f807741f78b08d80db8feeb23d9225ef1028",
+    "workload_divvy_0_shuffled.json.gz": "e3a3958b6e9fe9ba19296c04a49083a677c1dbe6eaac7bdf77c350e95fc572f9",
+    "workload_divvy_1_observed.json.gz": "e757eb8979dcfe0c11d5b2300c22c54b15686fc87db8a08c96ccde47567296b9",
+    "workload_divvy_1_shuffled.json.gz": "538e0ce9c998262bd4d0cb912078ef62931e5267530de94796ae1bbdf755cd12",
+    "workload_divvy_2_observed.json.gz": "2498de861769402d67743e952c8404bc07c2242d39f8b47ca4a8ca7f82b02029",
+    "workload_divvy_2_shuffled.json.gz": "4fc4bd48a0f37c8994f2984a045a52d0a24c5a3ea1f53d3b153224651e3e42f4"
+  }
+}

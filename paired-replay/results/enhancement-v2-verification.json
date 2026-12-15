@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "run_count": 25,
+  "returned_query_checks": 3035904,
+  "files": {
+    "results/amortization_v2/run_0.json.gz": "6fc0fbcd9bef2c85043708cb658c1b7fd461e2f0f65298489f2e4f7ea29eb65a",
+    "results/amortization_v2/run_1.json.gz": "1b05b4e0651bf929b32a102de25bbf21025304a9317376711379f3f57df84559",
+    "results/amortization_v2/run_2.json.gz": "7a2e255584162fbde17b44e613295a1fbf91fceeae9d8c070b9021eca59b15ea",
+    "results/amortization_131072_v2/run_0.json.gz": "25b95f85c42fcbbb71da5c33774d9c320eec60f727790d13f180e0281a859a40",
+    "results/amortization_131072_v2/run_1.json.gz": "7d55158fb7cd1e4e578aa9057a045dd5b65a96265b21755be9ca1a7c46010003",
+    "results/amortization_131072_v2/run_2.json.gz": "c60b4ac65b45b34d67f6a1c1ed0e274b8cf403712c39240969cd7e32a5031b71",
+    "results/spatial_paths_v2/run_100000_0_2.json.gz": "898acf0610ce03cf43c30afb5d5243ef80632a8049f48fe857b6ca3b17c270ed",
+    "results/spatial_paths_v2/run_100000_0_1.json.gz": "8dd0399b35c2e70e55a21fcf1f2f80d33f043ce191fb6c053f728cef16446d74",
+    "results/spatial_paths_v2/run_100000_1_2.json.gz": "ccc5c89d67a23bd4f9a44653048c2caea08730f1f642c24d45991db007a2e4ab",
+    "results/spatial_paths_v2/run_1000000_0_1.json.gz": "84ef289a6e0573e025ca11a9c1773ac2df09b20b20788fbb8ebd0bbff9678c30",
+    "results/spatial_paths_v2/run_100000_0_0.json.gz": "978f04bd600f5b2c3dc78fb792687111ba1492024bf4ff2ea1590de430773167",
+    "results/spatial_paths_v2/run_1000000_0_0.json.gz": "db61847ba6f27828e26b047ea52fb251d1597b49d59da9adad6bddfed3426d48",
+    "results/spatial_paths_v2/run_100000_1_0.json.gz": "c08c7e8403e6aa4b6d37cad9274eb2b816327d77c6c152411c5de81212bfc819",
+    "results/spatial_paths_v2/run_100000_1_1.json.gz": "5985e9a565da74d03e478a4d701b1c3c94ca2097cbc7b5f73e4c2a6e62d95707",
+    "results/zone_bitmap_v2/run_100000_0_2.json.gz": "87e41b49c10b44490ef2819e81b41be3cc21adc906ca37de7008c560e3effa98",
+    "results/zone_bitmap_v2/run_100000_0_1.json.gz": "f7cc2da4939350f10e046c3adfedd5e956d41a010d9586a09883fb4ff6966e9b",
+    "results/zone_bitmap_v2/run_100000_1_2.json.gz": "7146659f8d261c53e39a10f05a92ac3d5e5683dc7b46e81ea2d974b444e83130",
+    "results/zone_bitmap_v2/run_1000000_0_1.json.gz": "b05b032e4b9b1c2edfb4d1d7dd5bbbf27604dcd44feb3068bfb546bc2299c1a2",
+    "results/zone_bitmap_v2/run_100000_0_0.json.gz": "d2190734d2a2051abedf0e40259835f288f320e7559e15346e79b99e5b652c1a",
+    "results/zone_bitmap_v2/run_1000000_0_0.json.gz": "735130fc7b52953e97a4adb250738a53225e49c4d348121e42a3dde96767d5a0",
+    "results/zone_bitmap_v2/run_100000_1_0.json.gz": "771ef1905c00fa4a069227b64d209774b483e5b90b33d0a8b03d084640d252c0",
+    "results/zone_bitmap_v2/run_100000_1_1.json.gz": "1193ecb0b6a94b8a310ff11739cb106726773820b12f86c4a545fc196329a47a",
+    "results/quake_fair_v2/run_0.json.gz": "0144d170ff82a8cb59010973185ae580bdcc6858ec7c610520b8638c999b3d2c",
+    "results/quake_fair_v2/run_1.json.gz": "d9a5bf8577414d0308aa64f33037fb1940a76d82b50b0b450a04f1613185c6c2",
+    "results/quake_fair_v2/run_2.json.gz": "84a70a13933fa215be0de6310aa738d9d34ce4a56d0455edf4eb2109b489833d"
+  },
+  "scope": "new panels exhaustively checked; repeated returns checked individually; all spatial masks recomputed against live IDs; quality-floor selection checked with integer hit counts"
+}

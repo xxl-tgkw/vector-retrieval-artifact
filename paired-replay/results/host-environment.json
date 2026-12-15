@@ -1,0 +1,16 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-5.15.0-171-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "faiss-cpu": "1.15.0",
+    "torch": "2.10.0",
+    "pyarrow": "25.0.1",
+    "shapely": "2.1.2",
+    "matplotlib": "3.10.9",
+    "threadpoolctl": "3.6.0",
+    "PyMuPDF": "1.26.0"
+  },
+  "crackivf_source_sha256": "ba75d30ffe93ea646810bd89f62e7827f68c8faf56e50ed1c8568c72780e0488"
+}

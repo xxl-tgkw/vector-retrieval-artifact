@@ -1,34 +1,46 @@
-# UVR-Bench Reproducibility Artifact
+# Vector Retrieval Artifact
 
-A CPU-only study of vector-index maintenance. In the tested Fashion-MNIST workloads,
-rebuilding IVF incurs substantial maintenance without an established recall advantage.
-A query-alignment follow-up separates update-neighbor exposure from retrieval difficulty.
-This evaluates existing policies; it does not propose a new ANN algorithm.
+Start with [the spatial and temporal replay](paired-replay/README.md). This study compares the cost of maintaining a vector index with the cost of searching more partitions while trips continue to arrive.
 
-This repository contains the reproducibility artifact only. The manuscript, LaTeX
-source, bibliography, template files, and manuscript PDF are intentionally excluded.
-The artifact contains no author-identifying metadata.
+## New York and Chicago
 
-## Verify the supplied evidence
+The [evidence map](paired-replay/docs/enhancement-v4/claims.md) describes how to interpret the results. The [protocol](paired-replay/docs/enhancement-v4/protocol.md) defines query selection, update order and calibration. The 48 runs cover two datasets, two arrival orders, four IVF policies and three seeds. Public records establish when trips ended. Query schedules are experimental controls.
 
-Use Python 3.10.12. Install the tested stack, then verify offline with the supplied cache:
+- [Verification record](paired-replay/results/fresh-v4-verification.json) covers 60 active states, 76,800 exact-neighbor queries and 928,000 returned-query checks.
+- [Summary CSV](paired-replay/results/fresh-v4-summary.csv) reports held-out quality and service work in milliseconds.
+- [Per-seed ledgers](paired-replay/results/fresh-v4-ledgers.json) give the underlying update, search and calibration costs.
 
-~~~bash
+To reproduce the table and figure from saved results, run these commands in a fresh Python 3.10 environment from the repository root.
+
+```bash
+cd paired-replay
+sha256sum --check SHA256SUMS
+python3 -m pip install -r requirements.txt
+mkdir -p assets
+python3 scripts/analyze_fresh_v4.py
+python3 scripts/plot_fresh_v4.py
+```
+
+The [reproduction guide](paired-replay/README.md) explains how to fetch the public sources and independently recompute exact neighbors. The download step is only needed for reconstructing the trip inputs and running new searches.
+
+## Earlier experiments
+
+The root-level `data/`, `scripts/` and `results/` directories preserve separate benchmark studies. Their environment and measurements differ from the two-city replay. See the [artifact manifest](ARTIFACT_MANIFEST.md) for data provenance and scope.
+
+Use a separate working copy and environment for the commands below. Start in the repository root. Check the supplied hashes before regenerating outputs.
+
+```bash
+sha256sum --check SHA256SUMS
 python3 -m pip install -r requirements-tested.txt
-python3 scripts/audit_validation.py
-python3 scripts/verify_ground_truth.py
-python3 scripts/stat_tests.py
-python3 -m pytest -q
-~~~
+python3 scripts/verify_native_dynamic.py
+python3 scripts/verify_semantic_lifecycle.py --input results/lifecycle_v4
+```
 
-The audit checks 135 jobs and 42,750 measured searches. The independent SciPy check
-recomputes all 6,000 stored exact neighbor sets. Install pytest separately to run
-the regression suite. Verification writes separate reports; it does not retime runs.
+The [native checks](results/native_dynamic_v1/) cover the structure of saved response files. Recomputing semantic recall from the source vectors requires the inputs listed in the manifest. The stored [validation audit](results/validation_audit.json) covers 135 jobs and 42,750 measured searches. The independent [ground-truth check](results/ground_truth_verification.json) covers 6,000 saved neighbor sets.
 
-## Reproduce new timings
+### Timing and query alignment
 
-Each command needs a **fresh output directory**; completed and partial results are
-protected. Run timing commands sequentially. Faiss/OpenMP/BLAS use one thread.
+Use a **fresh output directory** for each run. Existing results are protected. Run timing commands sequentially. Faiss/OpenMP/BLAS use one thread.
 
 ~~~bash
 python3 scripts/run_validation.py --output results/reproduction_ratio --seeds 5
@@ -38,29 +50,11 @@ python3 scripts/summarize_validation.py --input results/reproduction_ratio
 ~~~
 
 These reproduce the workload with the current metadata format. The exact v3 source is
-scripts/protocol_snapshots/validation_v3.py; its hash matches the original environment.
-It is a provenance snapshot, not an entrypoint to run from the snapshot directory.
-Current v4 computes ground truth only for the largest requested query prefix;
-source reservoirs and perturbations remain unchanged.
+`scripts/protocol_snapshots/validation_v3.py`. Its hash matches the original environment. Use `scripts/run_validation.py` for new runs. This runner computes ground truth only for the largest requested query prefix and preserves the original sampling and perturbations.
 
-Recorded runs finished in minutes without a GPU. The committed JSON and event logs are
-the fixed evidence snapshot; reruns write to fresh output directories and do not alter
-the committed evidence.
+### Semantic retrieval and index maintenance
 
-## Regenerate figures and verification reports
-
-~~~bash
-python3 scripts/audit_validation.py
-python3 scripts/stat_tests.py
-python3 scripts/build_audited_figures.py
-python3 scripts/make_pareto_figure.py
-python3 scripts/make_sensitivity_figure.py
-~~~
-
-The semantic extension uses a separately downloaded 485 MB GloVe-100 file. Prepare
-it once with `python3 scripts/prepare_semantic_data.py`; the manifest records the
-source checksum and upstream PDDL notice. The pilot (seed 100) is not pooled. The
-full 80-run extension and verification are:
+The 80-run semantic study uses GloVe-100. See [source preparation](data/semantic_glove/SOURCE.md) for the original 485 MB input. The pilot uses a separate seed. Run the following commands in a new working copy after moving the supplied results for this study aside.
 
 ~~~bash
 python3 scripts/run_semantic.py --output results/semantic_v1 --seeds 0 1 2 3 4 5 6 7 8 9
@@ -68,9 +62,7 @@ python3 scripts/analyze_semantic.py --input results/semantic_v1
 python3 scripts/verify_semantic_truth.py --input results/semantic_v1
 ~~~
 
-The separate external scale check replays the same protocol at 100k and 250k final
-vectors (three seeds, 128 official held-out queries); it is not pooled with the primary
-statistics:
+The separate scale check uses 100k and 250k vectors, three seeds and 128 held-out queries. Download the full GloVe HDF5 file to `data/semantic_glove/glove-100-angular.hdf5` and check the source hash in the data guide before running this extension.
 
 ~~~bash
 python3 scripts/run_semantic_scale.py --output results/reproduction_scale_100k --sizes 100000 --seeds 0 1 2 --nq 128
@@ -78,7 +70,7 @@ python3 scripts/run_semantic_scale.py --output results/reproduction_scale_250k -
 ~~~
 
 The rebuild-frequency sensitivity uses five seeds and compares fixed, period-four,
-period-two and every-round schedules:
+period-two and every-round schedules.
 
 ~~~bash
 python3 scripts/run_semantic_rebuild_sensitivity.py --output results/reproduction_rebuild_frequency --seeds 0 1 2 3 4
@@ -88,8 +80,27 @@ python3 scripts/verify_external_validation.py \
   --schedule results/reproduction_rebuild_frequency
 ~~~
 
+The one-million-vector extension uses 800k base vectors and five 40k update rounds.
+It compares fixed/rebuilt IVF and HNSW under the same shifted/shuffled arrival orders,
+with 64 validation and 64 held-out test queries.
+
+~~~bash
+python3 scripts/run_dynamic_1m.py --output results/reproduction_1m_dynamic --seeds 0 --nq 128
+python3 scripts/verify_dynamic_1m.py --input results/reproduction_1m_dynamic
+~~~
+
+The [native logs](results/native_dynamic_v1/) cover FreshDiskANN and CONDA at one million vectors. SPFresh uses the in-memory backend on 6,000 vectors. These measurements cover host memory only. See the [native configuration](results/native_dynamic_v1/native_probe.md) and [UBIS coverage note](results/native_dynamic_v1/ubis_probe.md).
+
+The following commands regenerate the CONDA input streams and rescore the saved responses using the public GloVe HDF5 file.
+
+~~~bash
+python3 scripts/prepare_conda_inputs.py --output /tmp/conda-shifted --order shifted
+python3 scripts/score_conda_native.py --inputs /tmp/conda-shifted \
+  --results results/native_dynamic_v1/conda_shifted
+~~~
+
 The lifecycle extension is a separate five-seed, 20-run check of staged inserts and
-deletes, commit/rollback visibility, synchronized concurrent reads, and persistence:
+deletes, commit/rollback visibility, synchronized concurrent reads, and persistence. Move the supplied `results/lifecycle_v4/` aside in a working copy before running the example.
 
 ~~~bash
 python3 scripts/run_semantic_lifecycle.py --output results/lifecycle_v4 --seeds 0 1 2 3 4
@@ -97,17 +108,27 @@ python3 scripts/analyze_semantic_lifecycle.py --input results/lifecycle_v4
 python3 scripts/verify_semantic_lifecycle.py --input results/lifecycle_v4
 ~~~
 
-The semantic run uses GloVe word embeddings, not sentence embeddings or RAG. Shifted
-and shuffled conditions contain the same final vectors and held-out query IDs; only
-arrival order changes. Budget measurements share one index per run.
-These are matched public streaming traces, not proprietary production ANN logs.
+The additional document-semantic fixture is prepared from the cached public HotpotQA
+validation split and the Apache-2.0 all-MiniLM-L6-v2 encoder. It uses 100k title-prefixed
+context-sentence vectors, 80k initial vectors, five 4k updates, 256 fixed queries and
+three seeds. Move the supplied `results/hotpot_semantic_v1/` aside in a working copy before running the example.
+
+~~~bash
+python3 scripts/prepare_hotpot_semantic_data.py
+python3 scripts/run_hotpot_semantic.py --output results/hotpot_semantic_v1 --seeds 0 1 2
+python3 scripts/analyze_hotpot_semantic.py
+~~~
+
+HotpotQA is a document-semantic protocol validation, not an agent trajectory, a RAG
+answer-quality benchmark, or a production timestamp trace. The primary semantic run
+uses GloVe word embeddings. Shifted
+and shuffled conditions contain the same base membership, update membership, final
+vectors, and held-out query IDs; only update arrival order changes. Budget measurements
+share one index per run. The arrival sequences are controlled permutations of public vectors.
 The scale and rebuild-frequency runs are external validation layers. Their raw outputs
 are retained separately and are not pooled with the ten-seed semantic mechanism tests.
 
-The ratio and alignment figures use audited records. The generated PDFs in `results/`
-are convenience views; numerical verification is performed from the JSON ledgers.
-
-## Evidence boundaries
+### Historical results
 
 | Source | Jobs | Interpretation |
 |---|---:|---|
@@ -119,10 +140,7 @@ are convenience views; numerical verification is performed from the JSON ledgers
 | results/scale.json | 18 | 6k/12k/24k timing diagnostics; indexed query copies; no larger held-out quality claim |
 | results/semantic_scale_100k_v2 and _250k_v2 | 36 | 100k/250k GloVe scale validation; three seeds; 128 official queries; not pooled |
 | results/semantic_rebuild_sensitivity_v1 | 40 | Five-seed rebuild-frequency sensitivity; fixed/period-4/period-2/every-round schedules |
+| results/hotpot_semantic_v1 | 24 | Three-seed HotpotQA document-semantic extension; 100k 384-d vectors; not pooled with GloVe mechanism tests |
 
-results/validation_v2 is a no-drift diagnostic. results/ratio.json and
-results/stat_tests.json are historical outputs superseded by audited event totals and
-exact paired tests; retained for traceability.
 
-See `ARTIFACT_MANIFEST.md` for provenance, checksums, scope, and known limitations.
-No manuscript or submission package is distributed by this repository.
+See [table generation](paper/README.md) for optional analysis outputs. The repository snapshot includes code, data descriptors, logs and checksums. Manuscripts are distributed separately.

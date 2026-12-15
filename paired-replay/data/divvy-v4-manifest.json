@@ -1,0 +1,45 @@
+{
+  "source": "City of Chicago, Divvy System Data",
+  "home": "https://divvybikes.com/system-data",
+  "license": "https://divvybikes.com/data-license-agreement",
+  "inputs": [
+    {
+      "url": "https://divvy-tripdata.s3.amazonaws.com/202401-divvy-tripdata.zip",
+      "sha256": "1a4efaba66d1a7a6450cbb699a53de9ef7b0bb0879949117f294cd91839fc427",
+      "rows": 144873,
+      "kept": 139529
+    },
+    {
+      "url": "https://divvy-tripdata.s3.amazonaws.com/202404-divvy-tripdata.zip",
+      "sha256": "a0609d3835e8fa58def3330ac61a8e61f27cfabf852d30afc2ab756712e2fe8b",
+      "rows": 415025,
+      "kept": 402107
+    },
+    {
+      "url": "https://divvy-tripdata.s3.amazonaws.com/202407-divvy-tripdata.zip",
+      "sha256": "a0c9c2453c9e1e071314780193b68bc502c53389136bd8e2f35b4254babe46ac",
+      "rows": 748962,
+      "kept": 725625
+    },
+    {
+      "url": "https://divvy-tripdata.s3.amazonaws.com/202410-divvy-tripdata.zip",
+      "sha256": "f58aa4dead420d60d7eabae0b31d135990024de107eb003b9670b04120d67767",
+      "rows": 616281,
+      "kept": 601735
+    }
+  ],
+  "eligible": 1868996,
+  "seed": 20261215,
+  "dimensions": 16,
+  "corpus": 1000000,
+  "query_pool": 20000,
+  "local_timestamp_unit": "milliseconds",
+  "arrays": {
+    "vectors": "cc8365f42203c082695c7c054de4aa79713eab163c0461bed77321c27f84076e",
+    "time": "9433a8d55c949ad6591d6d9bd2b07e3bd7d320fe75e195a55aaccffb6ef41c42",
+    "source": "0e1dd1a8dda18a982ecd6c4985ebe0235e179d0d323b68dca099c9143c0e3058",
+    "query_vectors": "6144357930555c009fd9c103cd36eb19b30243560afb2f3c6dde886acb378c07",
+    "query_time": "7a0776436e48a949b7dd0dd0cd98909138817f4278976e94eacb0037f8724bf8",
+    "query_source": "30a9c6b8c057d0807782ef2354276aefa3092ae49efadbf83598b855fed48fe4"
+  }
+}

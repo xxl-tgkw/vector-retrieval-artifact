@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "city": "tlc",
+  "active_states": 30,
+  "queries": 38400,
+  "tied_boundaries": 0,
+  "source_hashes": {
+    "workload_tlc_0_observed.json.gz": "4534ea4454d1b1dd2e96a6158098c974609ee9cf5e676824beb66e06a9c23ba0",
+    "workload_tlc_0_shuffled.json.gz": "dd762ea2dcdad167f77e56d3d5c67993e7f46cd34f9e293350b86ddbbb622c76",
+    "workload_tlc_1_observed.json.gz": "77bce56d140ffec524b877f2f84bfc70afdb21e5e8a10546be65cacae954cfb0",
+    "workload_tlc_1_shuffled.json.gz": "c6ccfbc5e730e61c0820e448bd06e2c282242399c3de43ac7cfb2e16100965dd",
+    "workload_tlc_2_observed.json.gz": "1980e37ad59b512fc7e83e0c672933373021c46aedbf4b198a33385384565ec6",
+    "workload_tlc_2_shuffled.json.gz": "b924a74f2ae1668172a10e05d2957d0b8872be8695114eda5cc9e7db5ee1fa80"
+  }
+}
