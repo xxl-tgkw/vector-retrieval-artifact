@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "matched_runs": 24,
+  "matched_states": 60,
+  "exact_queries": 76800,
+  "ties": 49,
+  "returned_rows": 285952,
+  "v4_rechecked_rows": 118784,
+  "reader_blocks": 48,
+  "identical_readers": true,
+  "identical_to_batch": 48
+}

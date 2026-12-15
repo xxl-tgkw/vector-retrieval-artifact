@@ -34,3 +34,7 @@ The exhaustive verifier recomputes all 76,800 top-ten boundaries and checks disj
 ## Scope
 
 Read docs/enhancement-v4/protocol.md and docs/enhancement-v4/claims.md before interpreting the cost ratios. Event chronology is observed. Actual ANN requests, ingestion latency and service maintenance decisions are unavailable. The separate repeated-demand runs are summarized here. Their raw logs, native dependencies and older supporting archives are in the full offline companion, outside this compact repository snapshot.
+
+## Matched sizes and validation samples
+
+The [follow-up guide](exploratory/scale_readers/REPRODUCE.md) covers the two sizes, read-only clients and validation panels. Prepare the NYC fixture as described above before running that guide. The panel estimates reuse costs and are separate from the original and matched full replays.

@@ -1,0 +1,7 @@
+seed,policy,matching_positions,same_val_ids,same_test_ids,original_val4_misses,matched_val4_misses,original_budget,matched_budget
+0,ivf_fixed,620,129,531,9,2,16,8
+0,ivf_rebuilt,620,129,531,1,0,8,8
+1,ivf_fixed,614,123,527,1,9,8,16
+1,ivf_rebuilt,614,123,527,1,1,8,8
+2,ivf_fixed,622,120,543,2,2,8,8
+2,ivf_rebuilt,622,120,543,2,0,8,8

@@ -1,0 +1,13 @@
+{
+  "start_unix": 1797306418.5698907,
+  "faiss": "1.15.0",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "python": "3.10.12",
+  "timed_threads_per_call": 1,
+  "source": {
+    "study.py": "0f236c28d327c708cd5fb4830010b288d003eaaf263d57f49374120e7871c9a1",
+    "run_operational.py": "8686b284218127f72222f24f540ef0a8b319ba453862b43a0fda8f9c12c93949",
+    "run_fresh_v4.py": "9035350d709d95f984b2cd6ce1faab63bc1571a4e97cccebed21c44dc5556667"
+  }
+}

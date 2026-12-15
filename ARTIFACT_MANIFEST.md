@@ -14,6 +14,10 @@
 
 The Chicago input consists of four nonconsecutive months. Rebuild the features from the official archives according to the source license. Verification against the saved neighbor lists can run without the original trip files. A full independent reconstruction needs the public downloads. The repeated-panel studies are summarized here and have a different request schedule.
 
+## Matched corpus sizes and validation sensitivity
+
+The [follow-up study](paired-replay/exploratory/scale_readers/README.md) includes the raw matched-run logs, new validation panels, scripts, per-seed totals and read-only client measurements. Its [reproduction guide](paired-replay/exploratory/scale_readers/REPRODUCE.md) separates complete replays from estimates that reuse earlier timing components. Verify the root checksums and then run the nested checksum command from inside `paired-replay/`.
+
 ## Earlier evidence
 
 The historical image-vector study includes a 105-job validation matrix and two 15-job query-alignment follow-ups. Additional runs comprise 180 reference, 18 public, 48 sensitivity and 18 scale observations. Their settings and evidence boundaries are listed in the [root guide](README.md).

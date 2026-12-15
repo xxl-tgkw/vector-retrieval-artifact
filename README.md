@@ -4,6 +4,8 @@ Start with [the spatial and temporal replay](paired-replay/README.md). This stud
 
 ## New York and Chicago
 
+The [matched-size and calibration study](paired-replay/exploratory/scale_readers/README.md) adds 24 replays, 48 validation panels and 48 read-only measurement blocks. See the [paired costs](paired-replay/exploratory/scale_readers/pairs.csv), [calibration estimates](paired-replay/exploratory/scale_readers/calibration.csv), [reader timings](paired-replay/exploratory/scale_readers/readers.csv) and [audit record](paired-replay/exploratory/scale_readers/audit.json). The matched study changes the last Chicago panel. Its estimates and timings are reported separately from the original experiment below.
+
 The [evidence map](paired-replay/docs/enhancement-v4/claims.md) describes how to interpret the results. The [protocol](paired-replay/docs/enhancement-v4/protocol.md) defines query selection, update order and calibration. The 48 runs cover two datasets, two arrival orders, four IVF policies and three seeds. Public records establish when trips ended. Query schedules are experimental controls.
 
 - [Verification record](paired-replay/results/fresh-v4-verification.json) covers 60 active states, 76,800 exact-neighbor queries and 928,000 returned-query checks.
