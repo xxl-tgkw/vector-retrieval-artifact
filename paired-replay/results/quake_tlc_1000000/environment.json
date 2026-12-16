@@ -1,0 +1,13 @@
+{
+  "upstream": "https://github.com/marius-team/quake",
+  "commit": "0651c88c5c71343191ef06ee4ed292cb4a01e1aa",
+  "threads": 1,
+  "nlist": 128,
+  "niter": 20,
+  "maintenance_window": 64,
+  "build": "Release CPU, NUMA off, AVX512 on for the recorded Xeon host; see binding hash",
+  "runner_sha256": "80dcb26dfabcadfa0ee3d0212455281af55f60b881cad4048f186a51179e4888",
+  "bindings_sha256": "0b18f136742e30b73ae67d1c91b88468c9540ffbd4d2ee5ae66816e2dc502668",
+  "mode": "global only; independent native fixed4 / aps95 histories; no query budget scan",
+  "temporal_semantics": "physical removal before insertion and official maintenance after each batch"
+}

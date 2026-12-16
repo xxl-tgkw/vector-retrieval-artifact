@@ -1,5 +1,17 @@
 # Vector Retrieval Artifact
 
+## Reproduce Figure 4
+
+Run this single command from the repository root with Python 3.10 and Matplotlib 3.10.9 installed.
+
+```bash
+python3 paired-replay/scripts/plot_prefix_costs.py
+```
+
+The [script](paired-replay/scripts/plot_prefix_costs.py) reads [pairs.csv](paired-replay/exploratory/scale_readers/pairs.csv) and writes `paired-replay/assets/prefix_costs.pdf`. It runs offline. To recompute every prefix and quality check from the original batches, run `python3 paired-replay/scripts/check_prefix_costs.py`. The [spatial costs](paired-replay/docs/enhancement-v4/controls.md) and [additional timing and radius checks](paired-replay/exploratory/decision/README.md) have separate offline checks.
+
+## Two-city evaluation
+
 Start with [the spatial and temporal replay](paired-replay/README.md). This study compares the cost of maintaining a vector index with the cost of searching more partitions while trips continue to arrive.
 
 ## New York and Chicago

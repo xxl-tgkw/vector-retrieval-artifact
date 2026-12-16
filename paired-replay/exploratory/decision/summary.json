@@ -1,0 +1,153 @@
+{
+  "policies": 24,
+  "prefixes": 96,
+  "spatial_boundary_ties": 47,
+  "serial": true,
+  "chicago_margin_ids_and_counts_match": true,
+  "full": [
+    {
+      "city": "tlc",
+      "seed": 0,
+      "rep": 0,
+      "both": false,
+      "delta_C": 1500.9776919999995,
+      "delta_CV": 1976.088644999999,
+      "fixed_worst": 0.998046875,
+      "rebuilt_worst": 0.9982421875,
+      "first_C": null,
+      "first_CV": null
+    },
+    {
+      "city": "tlc",
+      "seed": 1,
+      "rep": 0,
+      "both": true,
+      "delta_C": 304.63259500000026,
+      "delta_CV": 175.3986220000006,
+      "fixed_worst": 0.9994140625,
+      "rebuilt_worst": 0.99921875,
+      "first_C": null,
+      "first_CV": null
+    },
+    {
+      "city": "tlc",
+      "seed": 2,
+      "rep": 0,
+      "both": true,
+      "delta_C": 268.0505460000011,
+      "delta_CV": 17.617661000002045,
+      "fixed_worst": 0.999609375,
+      "rebuilt_worst": 0.99931640625,
+      "first_C": null,
+      "first_CV": null
+    },
+    {
+      "city": "divvy",
+      "seed": 0,
+      "rep": 0,
+      "both": true,
+      "delta_C": -1486.8843249999995,
+      "delta_CV": -2002.2175889999994,
+      "fixed_worst": 0.99970703125,
+      "rebuilt_worst": 0.99970703125,
+      "first_C": 384,
+      "first_CV": 128
+    },
+    {
+      "city": "divvy",
+      "seed": 0,
+      "rep": 1,
+      "both": true,
+      "delta_C": -1191.7612889999996,
+      "delta_CV": -1621.1231409999996,
+      "fixed_worst": 0.99970703125,
+      "rebuilt_worst": 0.99970703125,
+      "first_C": 512,
+      "first_CV": 256
+    },
+    {
+      "city": "divvy",
+      "seed": 0,
+      "rep": 2,
+      "both": true,
+      "delta_C": -1260.213988,
+      "delta_CV": -1785.5254089999999,
+      "fixed_worst": 0.99970703125,
+      "rebuilt_worst": 0.99970703125,
+      "first_C": 384,
+      "first_CV": 128
+    },
+    {
+      "city": "divvy",
+      "seed": 1,
+      "rep": 0,
+      "both": true,
+      "delta_C": 310.09268199999974,
+      "delta_CV": 432.6003089999997,
+      "fixed_worst": 0.99970703125,
+      "rebuilt_worst": 1.0,
+      "first_C": null,
+      "first_CV": null
+    },
+    {
+      "city": "divvy",
+      "seed": 1,
+      "rep": 1,
+      "both": true,
+      "delta_C": 404.6174940000003,
+      "delta_CV": 334.0721190000004,
+      "fixed_worst": 0.99970703125,
+      "rebuilt_worst": 1.0,
+      "first_C": null,
+      "first_CV": null
+    },
+    {
+      "city": "divvy",
+      "seed": 1,
+      "rep": 2,
+      "both": true,
+      "delta_C": 300.77347900000007,
+      "delta_CV": 242.82108000000017,
+      "fixed_worst": 0.99970703125,
+      "rebuilt_worst": 1.0,
+      "first_C": null,
+      "first_CV": null
+    },
+    {
+      "city": "divvy",
+      "seed": 2,
+      "rep": 0,
+      "both": true,
+      "delta_C": -706.2580849999999,
+      "delta_CV": -1041.8704549999998,
+      "fixed_worst": 0.99970703125,
+      "rebuilt_worst": 0.9998046875,
+      "first_C": 640,
+      "first_CV": 256
+    },
+    {
+      "city": "divvy",
+      "seed": 2,
+      "rep": 1,
+      "both": true,
+      "delta_C": -515.58355,
+      "delta_CV": -849.2689600000001,
+      "fixed_worst": 0.99970703125,
+      "rebuilt_worst": 0.9998046875,
+      "first_C": 640,
+      "first_CV": 256
+    },
+    {
+      "city": "divvy",
+      "seed": 2,
+      "rep": 2,
+      "both": true,
+      "delta_C": -518.2939150000002,
+      "delta_CV": -884.1768960000004,
+      "fixed_worst": 0.99970703125,
+      "rebuilt_worst": 0.9998046875,
+      "first_C": 640,
+      "first_CV": 256
+    }
+  ]
+}

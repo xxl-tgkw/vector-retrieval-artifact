@@ -22,3 +22,9 @@ The fresh replay logs record every measured budget. Each ledger charges only its
 - Experimental strength. Are both favorable and adverse outcomes retained? The losing Chicago seed, shuffled failure and lower-target outcomes are reported.
 - Completeness. Does this establish production demand? No. Completion times constrain eligibility only. A real request trace and independent deployments remain untested.
 - Design. Is the margin selected on the test panel? No. The common doubling rule was fixed before the v4 measurements. An exact tree supplies the top ten and exhaustive float64 distances independently check them.
+
+## Interpreting the prefixes
+
+The one-step margin was included in the one-pass protocol after the earlier repeated-demand failures. It leaves the validation prefix unchanged. A later first pass means a policy must measure additional budgets. In Chicago seeds 0 and 2 the validation differences (rebuilt minus fixed) are −532.005 and −351.622 ms. The first cost savings occur at 512 and 640 requests per update for C and at 128 and 256 for C+V. Seed 1 never pays within this range. Timing repeats preserve all full-demand decisions, while seed 0 first pays at 384 in two repeats and 512 in one.
+
+The 3 km access comparison holds masks and quality fixed. Scans cost 7.0 and 13.8 times as much as maintained zone bitmaps in the 100k and 1M append settings, excluding construction. The separate 1M spatial maintenance comparison uses 1,024 distinct test requests per update. Two pairs qualify at full demand. None of the qualifying prefixes saves work under either rule. The data do not establish a causal effect of adding a spatial predicate, since search invocation also changes.

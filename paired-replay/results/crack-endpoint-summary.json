@@ -1,0 +1,56 @@
+[
+  {
+    "seed": 0,
+    "name": "adapted",
+    "nprobe": 16,
+    "feasible": true,
+    "test_recall": 0.9890625,
+    "test_batch_ms": 19.195943139493465,
+    "validation_ms": 134.87064559012651
+  },
+  {
+    "seed": 0,
+    "name": "initial",
+    "nprobe": 4,
+    "feasible": true,
+    "test_recall": 0.99609375,
+    "test_batch_ms": 25.67362319678068,
+    "validation_ms": 339.21522088348866
+  },
+  {
+    "seed": 1,
+    "name": "adapted",
+    "nprobe": 16,
+    "feasible": true,
+    "test_recall": 0.99453125,
+    "test_batch_ms": 18.452204763889313,
+    "validation_ms": 130.27858175337315
+  },
+  {
+    "seed": 1,
+    "name": "initial",
+    "nprobe": 4,
+    "feasible": true,
+    "test_recall": 0.99921875,
+    "test_batch_ms": 25.566959753632545,
+    "validation_ms": 330.96128795295954
+  },
+  {
+    "seed": 2,
+    "name": "adapted",
+    "nprobe": 16,
+    "feasible": true,
+    "test_recall": 0.9984375,
+    "test_batch_ms": 18.805119208991528,
+    "validation_ms": 132.33457505702972
+  },
+  {
+    "seed": 2,
+    "name": "initial",
+    "nprobe": 4,
+    "feasible": true,
+    "test_recall": 0.99921875,
+    "test_batch_ms": 25.85495449602604,
+    "validation_ms": 336.11090015619993
+  }
+]

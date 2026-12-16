@@ -1,0 +1,8 @@
+{
+  "commit": "0651c88c5c71343191ef06ee4ed292cb4a01e1aa",
+  "threads": 1,
+  "k": 10,
+  "rule": "freeze structures after native replay; track_hits=false; common fresh validation/test panel, per-request timers; scan counts are implementation-native, not equated",
+  "runner_sha256": "d36f1a12d5aaadf7424075485c311664fa7ce92b6d5c78dcae8412612c7564e2",
+  "bindings_sha256": "0b18f136742e30b73ae67d1c91b88468c9540ffbd4d2ee5ae66816e2dc502668"
+}

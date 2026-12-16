@@ -1,6 +1,26 @@
 # Paired replay of spatial vector index maintenance
 
-This compact research artifact contains all 48 one-pass IVF runs and 12 workload logs, the trip-data preparation scripts, environment settings, summaries, verification scripts, and the cumulative-cost plot generator. It also includes summary evidence for the earlier repeated-demand and operational experiments. The older root-level release describes a different experiment set.
+This compact research artifact contains all 48 one-pass IVF runs and 12 workload logs, the trip-data preparation scripts, environment settings, summaries, verification scripts, and both cost plot generators. It also includes summary evidence for the earlier repeated-demand and operational experiments. The older root-level release describes a different experiment set.
+
+## Figure 4 in one command
+
+With Python 3.10 and Matplotlib 3.10.9 installed, run from this directory.
+
+```bash
+python3 scripts/plot_prefix_costs.py
+```
+
+The [plot script](scripts/plot_prefix_costs.py) reads the supplied [pairs.csv](exploratory/scale_readers/pairs.csv), checks all 24 original Chicago cells for each cost rule and creates `assets/prefix_costs.pdf`. It needs no trip downloads, native index installation or pre-existing output directory. The selected rows have origin v4, city divvy and size 1000000. Only pairs that meet the target at all five updates can win. Negative differences favor rebuilding. Prefixes of a given seed reuse the same batches.
+
+### Audit the figure, spatial access paths and new checks offline
+
+```bash
+python3 scripts/check_prefix_costs.py
+python3 scripts/check_spatial_costs.py
+python3 exploratory/decision/audit.py
+```
+
+These checks use the standard library and the supplied logs. Run with Python assertions enabled. The first script recomputes all 48 primary prefix pairs and 96 cost differences from the original runs. The second checks mask equality and Table 2 costs. The third checks the [three Chicago timing repeats and NYC 1M radius replay](exploratory/decision/README.md). See the [spatial and native guide](docs/enhancement-v4/controls.md) for the supporting R-tree, Quake and CrackIVF experiments.
 
 ## Check the recorded results without downloading trip history
 

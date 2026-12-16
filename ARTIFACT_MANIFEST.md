@@ -6,6 +6,9 @@
 
 | Evidence | Location |
 |---|---|
+| Figure 4 request prefixes | [Plot](paired-replay/scripts/plot_prefix_costs.py), [input](paired-replay/exploratory/scale_readers/pairs.csv), [raw batch check](paired-replay/scripts/check_prefix_costs.py) |
+| Spatial costs and native logs | [Table 2 check](paired-replay/scripts/check_spatial_costs.py) and [guide](paired-replay/docs/enhancement-v4/controls.md) |
+| Chicago timing repeats and NYC 1M radius queries | [Protocol](paired-replay/exploratory/decision/PROTOCOL.md) and [checked summary](paired-replay/exploratory/decision/summary.json) |
 | NYC taxi and Chicago bicycle source hashes | [NYC](paired-replay/data/tlc2025-manifest.json) and [Chicago](paired-replay/data/divvy-v4-manifest.json) |
 | Active sets, queries and returned IDs | [Recorded workloads and runs](paired-replay/results/fresh_v4/) |
 | Calibration, recall and charged operations | [Ledgers](paired-replay/results/fresh-v4-ledgers.json) and [summary](paired-replay/results/fresh-v4-summary.json) |

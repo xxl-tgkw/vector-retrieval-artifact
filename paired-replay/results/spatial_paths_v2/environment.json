@@ -1,0 +1,13 @@
+{
+  "implementation": "rtree 1.4.1/libspatialindex native R*-tree",
+  "threads": 1,
+  "paths": [
+    "active_scan",
+    "zone_postings",
+    "rtree"
+  ],
+  "predicate": "exact Euclidean circle after R-tree bounding box",
+  "selector": "native Faiss IDSelectorBitmap for every path",
+  "floor": 0.99,
+  "source_sha256": "f14a75aaf7f720f4166e6de9102b95237dfa9c9cd995fcbd9a49ad7632cee5c0"
+}

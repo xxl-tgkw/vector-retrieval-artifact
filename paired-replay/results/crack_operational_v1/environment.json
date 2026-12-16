@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/mageirakos/crack-ivf-vldb",
+  "commit": "d16c8c20734f009371efa3be03a9b1319ea0aa41",
+  "faiss_source": "custom faiss-crack built from the pinned source",
+  "threads": 1,
+  "nlist": 128,
+  "niter": 20,
+  "topK": 10,
+  "nprobe": 4,
+  "internal_candidates": 1000,
+  "source_sha256": "2f2c8186ae1020dc3c84a42b0a2243e5ec7074985e51711002790c4a3637b069",
+  "bindings_sha256": "441f15e2352238726ac54e42f31a5ec5e43a50955f5a7a366b5a32018a7b9d31",
+  "adapter": "override get_dynamic_nprobe to constant 4; TLC has no upstream dataset-specific probe mapping",
+  "cost_model": "unmodified upstream cost estimator calibrated for 16 threads; this run uses one thread",
+  "contract": "fixed active corpus; query-triggered CrackIVF adaptation; no insert/delete API claim",
+  "boundary": "query-aware native control, separate from event-time update experiments"
+}
